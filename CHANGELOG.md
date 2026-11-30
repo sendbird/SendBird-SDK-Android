@@ -1,5 +1,9 @@
 # Changelog
 
+## v3.1.28 (Nov 30, 2026)
+### Improvements
+- Fixed an issue where the first PING right after a reconnection could be silently dropped, causing the SDK to tear down a healthy connection with a `Server is unreachable.` error and repeat the disconnect-reconnect cycle every 5 seconds.
+
 ## v3.1.25 (Mar 6, 2023)
 ### Improvements
 - Fixed an issue where the okhttp library throws an `IllegalArgumentException: port out of range:-1` error and causes a crash.
