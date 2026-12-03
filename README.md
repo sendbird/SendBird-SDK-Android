@@ -12,6 +12,30 @@
 
 <br />
 
+## Build with Claude Code or Codex
+
+The [Sendbird Client Plugin](https://tools.docs.sendbird.com/plugins/client) is Sendbird's official plugin for Claude Code and Codex. It adds Sendbird Chat, UIKit, and Calls (1-to-1 voice and video calls) to iOS, Android, React, and React Native apps, writing code from Sendbird documentation and the Sendbird SDK installed in your project. Its source is at [sendbird/sendbird-client-plugin](https://github.com/sendbird/sendbird-client-plugin).
+
+In Claude Code:
+
+```bash
+claude plugin marketplace add sendbird/sendbird-plugins
+claude plugin install sendbird-client@sendbird
+```
+
+To move an app from Chat SDK v3 to v4, start a new session in your project and run `/sendbird-client:upgrade-sdk`, asking to move to v4. The plugin plans the move from Sendbird's public migration guide, Chat SDK first and UIKit after it, and changes your project only after you confirm.
+
+In Codex:
+
+```bash
+codex plugin marketplace add sendbird/sendbird-plugins
+codex plugin add sendbird-client@sendbird
+```
+
+Start a new session. When Codex shows **Hooks need review**, choose **Review hooks**, check what each hook runs, and press `t` to trust them. Then call `$sendbird-client:upgrade-sdk` in your project and ask to move to v4.
+
+The Client Plugin runs local shell scripts as hooks. Review [What runs on your machine](https://github.com/sendbird/sendbird-client-plugin#what-runs-on-your-machine) before installing.
+
 ## Table of contents
 
   1. [Introduction](#introduction)
